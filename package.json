@@ -29,7 +29,7 @@
   ],
   "dependencies": {
     "@emdash-cms/gutenberg-to-portable-text": "^1.5.0",
-    "graphql": "^17.1.0",
+    "graphql": "^17.2.0",
     "yaml": "^2.9.1"
   },
   "devDependencies": {
